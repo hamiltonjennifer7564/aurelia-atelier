@@ -334,3 +334,9 @@
 }
 
 
+
+/* ==== Mobile tidy-up (2026-12-05): hide the studio pricing tool from visitors ==== */
+@media (max-width: 760px) {
+  .diy-pricing-setup { display: none; }
+}
+.diy-pricing-setup { display: none; }

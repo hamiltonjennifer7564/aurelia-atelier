@@ -1891,3 +1891,47 @@ main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ==== Mobile tidy-up (2026-12-05): phones only, desktop untouched ====
+   Goals: shorter pages, calmer type, no empty boxes, less clutter. */
+@media (max-width: 760px) {
+  /* Empty filter-result box on Shop (only fills after choosing a theme) */
+  .theme-recipe:empty { display: none; }
+
+  /* Top bars: slimmer */
+  .announcement { padding-top: 7px; padding-bottom: 7px; }
+  .site-notice { padding: 10px 14px; font-size: 11px; line-height: 1.6; }
+
+  /* Calmer type scale */
+  h1 { font-size: 36px; line-height: 1.16; }
+  main h2 { font-size: 30px; line-height: 1.18; }
+  .section-head h2 { font-size: 30px; line-height: 1.18; }
+  .intro-wordmark { font-size: 44px; }
+  .intro-script { font-size: 30px; }
+
+  /* Shorter hero blocks */
+  .intro-visual img { width: 100%; max-height: 290px; object-fit: cover; }
+  .hero--entry { padding-top: 16px; padding-bottom: 24px; }
+  .hero-frame img { max-height: 330px; object-fit: cover; }
+
+  /* Tighter section rhythm (was 48-72px each, ~13 screens of scrolling) */
+  .products-section, .categories, .look, .story, .instagram { padding-top: 38px; padding-bottom: 38px; }
+  .atelier-themes, .diy-home, .essentials-home, .coming-home { padding-top: 32px; padding-bottom: 32px; }
+  .newsletter { padding-top: 36px; padding-bottom: 36px; }
+  .section-head { margin-bottom: 20px; }
+
+  /* Product cards: less cramped text in the 2-up grid */
+  .product-grid { gap: 18px 10px; }
+  .product-info h3 { font-size: 17px; line-height: 1.25; }
+  .product-material { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+  /* The tall dark feature photo */
+  .look-media img { width: 100%; max-height: 430px; object-fit: cover; }
+
+  /* Essentials rows: a little air, smaller thumb */
+  .essential-card { padding: 12px; gap: 12px; }
+
+  /* Footer: trim the long tail */
+  .footer { padding-top: 34px; }
+  .footer-grid { row-gap: 22px; padding-bottom: 24px; }
+}
